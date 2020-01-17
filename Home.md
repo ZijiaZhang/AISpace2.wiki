@@ -1,0 +1,26 @@
+Welcome to the AISpace2 wiki!
+
+# What's different
+
+## Added Set Up Option for docker
+- Will not interfere with installed Python
+- Work on different platforms
+- ...
+
+### Usage
+- Make sure you have docker set up
+- Before the first run, execute the command
+```
+make docker-setup
+``` 
+- To launch the app, execute the command
+```
+make docker-run
+```
+- Open your browser and navigate to 
+```
+localhost:8080
+```
+
+### Known Issue
+- Need to resize the browser for the plot to show up.
