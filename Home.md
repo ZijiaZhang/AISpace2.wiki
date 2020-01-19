@@ -24,3 +24,11 @@ localhost:8080
 
 ### Known Issue
 - Need to resize the browser for the plot to show up.
+
+### FAQ
+1. I get error:
+```
+xcrun: error: invalid active developer path (/Library/Developer/CommandLineTools), missing xcrun at: /Library/Developer/CommandLineTools/usr/bin/xcrun
+```
+Solution:
+Run `xcode-select --install` to install xcode developer tools.
