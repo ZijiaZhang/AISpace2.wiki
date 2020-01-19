@@ -26,7 +26,7 @@ localhost:8080
 - Need to resize the browser for the plot to show up.
 
 ### FAQ
-1. I get error:
+1. I get error when running `make` on MacOS:
 ```
 xcrun: error: invalid active developer path (/Library/Developer/CommandLineTools), missing xcrun at: /Library/Developer/CommandLineTools/usr/bin/xcrun
 ```
