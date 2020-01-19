@@ -23,7 +23,7 @@ localhost:8080
 ```
 
 ### Known Issue
-- Need to resize the browser for the plot to show up.
+- Need to resize the browser for the plot to show up when using Chrome.
 
 ### FAQ
 1. I get error when running `make` on MacOS:
