@@ -18,7 +18,7 @@ cd AISpace2
 ```
 make docker-setup
 ``` 
-- Now you have the container seted up, to launch the app, execute the command
+- Now you have the container seted up, to launch the app afterwards, execute the command
 ```
 make docker-run
 ```
