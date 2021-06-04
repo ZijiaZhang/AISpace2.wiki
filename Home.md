@@ -32,3 +32,7 @@ xcrun: error: invalid active developer path (/Library/Developer/CommandLineTools
 ```
 Solution:
 Run `xcode-select --install` to install xcode developer tools.
+
+2. I got an error when Building jupyter lab
+This might be caused by the some bug(?) in the memory option with node. 
+Please try using the "force-install" option: ```make docker-force-setup```.
