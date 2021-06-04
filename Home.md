@@ -9,11 +9,16 @@ Welcome to the AISpace2 wiki!
 
 ### Usage
 - Make sure you have docker set up
+- Clone the repo
+```
+git clone https://github.com/ZijiaZhang/AISpace2.git
+cd AISpace2
+```
 - Before the first run, execute the command
 ```
 make docker-setup
 ``` 
-- To launch the app, execute the command
+- Now you have the container setedup, to launch the app, execute the command
 ```
 make docker-run
 ```
