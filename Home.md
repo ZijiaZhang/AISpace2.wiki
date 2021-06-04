@@ -36,4 +36,5 @@ Run `xcode-select --install` to install xcode developer tools.
 2. **I got an error when building jupyter lab**
 
 **Solution:** This might be caused by the some bug(?) in node memory option. 
+
 Please try using the "force-install" option: ```make docker-force-setup```.
