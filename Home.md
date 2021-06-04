@@ -26,13 +26,14 @@ localhost:8080
 - Need to resize the browser for the plot to show up when using Chrome.
 
 ### FAQ
-1. I get error when running `make` on MacOS:
+1. **I get error when running `make` on MacOS:**
 ```
 xcrun: error: invalid active developer path (/Library/Developer/CommandLineTools), missing xcrun at: /Library/Developer/CommandLineTools/usr/bin/xcrun
 ```
-Solution:
+**Solution:**
 Run `xcode-select --install` to install xcode developer tools.
 
-2. I got an error when Building jupyter lab
-This might be caused by the some bug(?) in the memory option with node. 
+2. **I got an error when building jupyter lab**
+
+**Solution:** This might be caused by the some bug(?) in node memory option. 
 Please try using the "force-install" option: ```make docker-force-setup```.
